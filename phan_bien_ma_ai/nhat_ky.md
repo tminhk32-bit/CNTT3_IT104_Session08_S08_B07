@@ -9,9 +9,9 @@ Cột bằng chứng ghi điều công cụ báo hoặc điều bạn đo đư�
 
 |Đoạn mã (tệp, dòng)|Quyết định|Lý do|Bằng chứng|
 |-|-|-|-|
-|`\* { box-sizing: border-box; margin: 0; padding: 0; }` (`css/style.css`, dòng 2 đến 6)|giữ|quy tắc khởi tạo đúng yêu cầu; thẻ rộng 20rem tính cả đệm và viền|ngăn Computed của thẻ: `box-sizing: border-box`, hình hộp ghi bề rộng 320|
-|`body { font-family: Manrope, Arial, sans-serif; font-size: 1rem; line-height: 1.6; color: #1f2a30; background-color: #f4f8f9; }` (`css/style.css`, dòng 8 đến 14)|giữ|khớp bảng màu, phông và cỡ chữ thân trang trong yêu cầu|ngăn Computed: `font-size: 16px`, `line-height: 25.6px`, `color: rgb(31, 42, 48)`|
-|`.site-header` thiếu `top: 0` (`css/style.css`, dòng 15 đến 21)|sửa|thêm `top: 0` để phần đầu trang dính đúng mép trên khi cuộn|ngăn Computed trước sửa: `position: sticky`, `top: auto`; sau khi cuộn ở 390px và 1280px không bám mép trên|
+|`\* { box-sizing: border-box; margin: 0; padding: 0; }` (`css/style.css`, dòng 2 đến 6)|giữ|quy tắc khởi tạo đúng yêu cầu; thẻ rộng 20rem tính cả đệm và viền|ngăn computed của thẻ: `box-sizing: border-box`, hình hộp ghi bề rộng 320|
+|`body { font-family: Manrope, Arial, sans-serif; font-size: 1rem; line-height: 1.6; color: #1f2a30; background-color: #f4f8f9; }` (`css/style.css`, dòng 8 đến 14)|giữ|khớp bảng màu, phông và cỡ chữ thân trang trong yêu cầu|ngăn computed: `font-size: 16px`, `line-height: 25.6px`, `color: rgb(31, 42, 48)`|
+|`.site-header` thiếu `top: 0` (`css/style.css`, dòng 15 đến 21)|sửa|thêm `top: 0` để phần đầu trang dính đúng mép trên khi cuộn|ngăn computed trước sửa: `position: sticky`, `top: auto`; sau khi cuộn ở 390px và 1280px không bám mép trên|
 |`.product-list { position: relative; }` (`css/style.css`, dòng 65 đến 67)|loại bỏ|làm sai điểm tựa cho `.badge`, khiến nhãn bị đẩy ra ngoài thẻ và chồng nhau|đo vị trí ở 390px và 1280px: hai `.badge` trùng tọa độ trên `.product-list`|
 |`.product-card` có `height: 22rem;` và thiếu `position: relative;` (`css/style.css`, dòng 70 đến 79)|sửa|bỏ `height: 22rem;` để thẻ tự giãn theo nội dung, thêm `position: relative;` làm điểm tựa cho `.badge`|hình hộp thẻ cốc 600 ml trước sửa có `height` cố định gây tràn mô tả; sau sửa bao trọn nội dung|
 |Khối `<article class="product-card">` và nội dung mô tả hoặc giá (`index.html`, dòng 26 đến 55)|giữ|đủ 3 sản phẩm, 2 nhãn giảm giá, không mất câu chữ nào|đối chiếu nội dung với `yeu\_cau\_gui\_ai.md`; kiểm tra W3C HTML|
